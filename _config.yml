@@ -21,7 +21,7 @@ url:              https://nicolettef.github.io/mlsc-302
 baseurl:          /mlsc-302
 email:            nfonseca@uvic.ca
 github:
-  repo:           https://nicolettef.github.io/mlsc-302
+  repo:           https://github.com/nicolettef/mlsc-302
   #               Be sure the 'Issues' feature is activated in 'Settings'
 
 plugins:
