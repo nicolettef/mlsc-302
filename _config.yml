@@ -17,8 +17,8 @@ no_solution:
 # Setup
 title:            MLSC 302 - Bioinformatics for Molecular Life Sciences 
 description:      An introduction to bioinformatics 
-url:              https://nicolettef.github.io/uvic-mlsc-302
-baseurl:          /uvic-mlsc-302
+url:              https://nicolettef.github.io/mlsc-302
+baseurl:          /mlsc-302
 email:            nfonseca@uvic.ca
 #feedbackurl:      docs.google.com/forms/d/1y35uJukuZ9MPKQWWqw0Y8R4VOiaOtFJezDY_t_kJfTs/
 #author:
@@ -26,7 +26,7 @@ email:            nfonseca@uvic.ca
   #url:            https://twitter.com/ethanwhite
 
 github:
-  repo:           https://nicolettef.github.io/uvic-mlsc-302
+  repo:           https://nicolettef.github.io/mlsc-302
   #               Be sure the 'Issues' feature is activated in 'Settings'
 
 plugins:
