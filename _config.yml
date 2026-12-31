@@ -15,7 +15,7 @@ no_solution:
   - "https://dcsem-solutions.weecology.org/solutions/Tidy-data-clean-up-SQL"
 
 # Setup
-title:            MLSC 302 - Bioinformatics for Molecular Life Sciences 
+title:            Bioinformatics for Molecular Life Sciences 
 description:      An introduction to bioinformatics 
 url:              https://nicolettef.github.io/mlsc-302
 baseurl:          /mlsc-302

@@ -4,7 +4,7 @@ title: Syllabus
 catalog: MLSC302 
 credits: 1.5
 semester: Spring 2027
-professor: Dr. Nicolette Fonseca (she/her)
+professor: Dr. Nicolette Fonseca
 office: Petch 260
 email: nfonseca@uvic.ca
 schedule: ['Tuesday, Wednesday and Friday, 11:30 AM-12:20 PM PT']
@@ -69,7 +69,7 @@ Changes to the schedule will be posted to both and announced on Brightspace.
 
 ### Course Communications
 
-I will contact you via Brightspace
+Students will be contacted via Brightspace
 
 Email: [{{ page.email }}](mailto:{{ page.email }})
 
@@ -93,7 +93,7 @@ Prerequisites and Expectations
 
 ### Purpose of Course
 
-In this course you will you will learn the fundamentals of computer programming that are necessary for conducting biological research. You will learn to use the command line to process genomics data and to write Python scripts that help you to clean and visualise biological data. 
+In this course you will you will learn the fundamentals of computer programming that are necessary for conducting biological research. You will learn to use the command line to process genomic data and to write Python scripts that help you to clean and visualise biological data. 
 
 ### Course Objectives and Goals
 
@@ -124,18 +124,19 @@ experience suggests that students who regularly miss class often struggle to lea
 * In-person exam #1, in class. Worth 30%
 * Group assignment, Brightspace and in-class. Worth 20%
 * In-person exam 2, in class. Worth 30%
-* In-class participation. Worth 5%
+* Class participation. Worth 5%
 
 ### Important dates
- Friday, Jan 29 2027: Quiz 1
- Friday, Feb 12 2027: In-person exam #1
- Friday, Feb 26 2027: Quiz 2
- Wednesday, Mar 03 2027: Group projects released
- Monday, Mar 22 2027: Group projects - slides and data figure due by 12 pm
- Tuesday, Mar 23 2027: Group presentations
- TBD, in-person exam #2 
+* Friday, Jan 29 2027: Quiz 1
+* Friday, Feb 12 2027: In-person exam #1
+* Friday, Feb 26 2027: Quiz 2
+* Wednesday, Mar 03 2027: Group projects released
+* Monday, Mar 22 2027: Group projects - slides and data figure due by 12 pm
+* Tuesday, Mar 23 2027: Group presentations
+* TBD, in-person exam #2 
 
 ### Deferrals
+
 * Each quiz has an automatic 1 day extension. If you need additional time, please contact me. 
 * Please notify me within 24 hours if you have missed in-class exam 1 or 2. 
 * If the first in-class exam is missed for any reason, its weight is transferred to the second in-class exam. Your second in-class exam will then be worth 60% of your grade. 
@@ -157,7 +158,6 @@ Artificial Intelligence (AI) is rapidly reshaping how we write code and analyse 
 
 There are no materials and supplies fees for this course.
 
-
 ### UVic Grading Scheme
 
 - **A+ 90-100**
@@ -173,6 +173,7 @@ There are no materials and supplies fees for this course.
 - **F <50**
 - **N\*\* <50**
 
+
 Learners who have completed the following elements will be considered to have completed the course and will be assigned a final grade:
 
 - In-class exam 1 and 2
@@ -186,5 +187,5 @@ We acknowledge and respect the Lək̓ʷəŋən (Songhees and Xʷsepsəm/Esquimal
 
 ## Course Schedule
 
-The detailed course schedule is available on Canvas and on the course website at:
+The detailed course schedule is available on Brightspace and on the course website at:
 [{{ site.url }}/schedule]({{ site.baseurl }}/schedule).
