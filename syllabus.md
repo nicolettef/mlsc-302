@@ -173,7 +173,7 @@ There are no materials and supplies fees for this course.
 - **F <50**
 - **N\*\* <50**
 
-
+N\*\* grades:
 Learners who have completed the following elements will be considered to have completed the course and will be assigned a final grade:
 
 - In-class exam 1 and 2
