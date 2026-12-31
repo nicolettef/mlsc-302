@@ -1,19 +1,18 @@
 ---
 layout: page
 title: Syllabus
-catalog: ALS 6501
-credits: 3
-semester: Fall 2025
-professor: Dr. Ethan White (he/him)
-office: Room 1 Building 150
-email: ethanwhite@ufl.edu
-phone: 352-294-2081
-schedule: ['Tuesdays, 12:50-1:40 pm ET', 'Wednesdays, 10:40-12:35 pm ET']
-location: "Newins-Ziegler Hall (NZH) 222"
-office_hours: "Fridays, 10-11 am"
-office_hours_location: "Building 150 (and Zoom - [link](https://ufl.zoom.us/j/95159104000?pwd=MDjrM5MYJNbehlc6lEHkWPkPjwS6UC.1))" 
-TA: Alex Blochel
-TA_email: alexanderblochel@ufl.edu
+catalog: MLSC302 
+credits: 1.5
+semester: Spring 2027
+professor: Dr. Nicolette Fonseca (she/her)
+office: Petch 260
+email: nfonseca@uvic.ca
+schedule: ['Tuesday, Wednesday and Friday, 11:30 AM-12:20 PM PT']
+location: "Human and Social Development (HSD) A240"
+office_hours: "Fridays, 1:00-2:00 pm"
+office_hours_location: "Petch 260" 
+TA: Oscar Grainger
+TA_email: ograinger@uvic.ca
 ---
 
 ## Course
@@ -31,7 +30,6 @@ Office: {{ page.office }}
 Email:
 [{{ page.email }}](mailto:{{ page.email }})
 
-Phone: {{ page.phone }}
 
 
 ### Location
@@ -52,7 +50,7 @@ Times: {{ page.office_hours }}
 
 Location: {{ page.office_hours_location }}
 
-Or by appointment - please message both {{ page.professor }} and {{ page.TA }} in Canvas
+Or by appointment on Tuesday - please email both {{ page.professor }} and {{ page.TA }}
 
 
 ### Teaching Assistant
@@ -65,13 +63,13 @@ Email: [{{ page.TA_email }}](mailto:{{ page.TA_email }})
 ### Website
 
 The syllabus and other relevant class information and resources will be posted
-on Canvas and at [{{ site.url}}]({{ site.baseurl }}/).
-Changes to the schedule will be posted to both and announced on Canvas.
+on Brightspace and at [{{ site.url}}]({{ site.baseurl }}/).
+Changes to the schedule will be posted to both and announced on Brightspace.
 
 
 ### Course Communications
 
-Canvas: Messages in canvas are the preferred method for course communication
+I will contact you via Brightspace
 
 Email: [{{ page.email }}](mailto:{{ page.email }})
 
@@ -80,81 +78,38 @@ Email: [{{ page.email }}](mailto:{{ page.email }})
 
 There is no required text book for this class.
 
-All needed material is openly available on the course website. If you are
-interested in additional reading on the topics we are covering I highly
-recommend [R for Data Science](https://r4ds.hadley.nz/), which is freely
-available on the web.
+All needed material is openly available on the course website. Additional readings will be added to the tutorials or shared on slides. 
 
 
 ### Course Description
 
-An introduction to data management, manipulation, and analysis, with an emphasis
-on biological problems. Class consists of short introductions to new concepts
-followed by hands on computing exercises using R and SQLite, but the concepts
-apply to programming languages and databases more generally. No background in
-computing is required.
-
+An introduction to bioinformatics for biology students. No programming experience is required. Students will learn to use the command line and to run basic Python scripts. Lectures cover the applications of next-generation sequencing in human health, and lecture topics are paired with hands-on tutorials.
 
 ### Prerequisite Knowledge and Skills
 
-Knowledge of basic biology to provide context for exercises.
-
+Prerequisites and Expectations
+* Knowledge of basic biology
+* Completion of MICR 200B
 
 ### Purpose of Course
 
-In this course you will learn all of the fundamental aspects of computer
-programming that are necessary for conducting biological research. By the end of
-the course you will be able to use these tools to import data into R, perform
-analysis on that data, and export the results to graphs, text files, and
-databases. By learning how to get the computer to do your work for you, you will
-be able to do more science faster.
-
+In this course you will you will learn the fundamentals of computer programming that are necessary for conducting biological research. You will learn to use the command line to process genomics data and to write Python scripts that help you to clean and visualise biological data. 
 
 ### Course Objectives and Goals
 
 Students completing this course will be able to:
 
-* Create well structured data
-* Extract information from data
-* Write computer programs in R
-* Automate data analysis
-* Apply these tools to address biological questions
-* Apply general data management and analysis concepts to other programming
-  languages and database management systems
-
-
-### How this course relates to the Student Learning Outcomes in Wildlife Ecology and Conservation
-
-This course contributes to the 'Quantitative Skills' and 'Conducting and
-Analyzing Independent/Original Research' Student Learning Outcomes specified in
-the
-[Ph.D. and MS in Wildlife Ecology and Conservation Academic Assessment Plans](https://fora.aa.ufl.edu/docs/1//16Apr13//CALS_WIE_PHD_GAAP_2012-2013_final.pdf),
-by providing students the skills and knowledge they need to manage and analyze
-the data used in research.
+* Create well structured projects and datasets
+* Use the command line for genomics data analysis
+* Write computer programs in Python
+* Explain how next generation sequencing works
+* Download and work with datasets from public databases
+* Work in a group to analyse, interpret and communicate bioinformatics analyses
 
 
 ### Instructional Methods
 
-Classes will involve brief introductions to new concepts followed by working on exercises in
-class that cover that concept. While students are working on exercises the
-instructor will actively engage with students to help them understand material
-they find confusing, explain misunderstandings and help identify mistakes that
-are preventing students from completing the exercises, and discuss novel
-applications and alternative approaches to the data analysis challenges students
-are attempting to solve.
-
-### Gender-Neutral and Family Restrooms
-
-There are two gender-neutral restrooms available in the building where the course is taught:
-* 1st floor in Room 124
-* 3rd floor in Room 304
-
-There are also two gender-neutral restrooms available in the building where the instructor's office is located.
-
-For more information on gender-neutral and family restrooms see:
-
-- [UF Campus Map](https://campusmap.ufl.edu/#/) (click the menu in top left corner, select `Wellness`, and select either `Inclusive, Unisex Restrooms` or `Inclusive, Family Restrooms`)
-- [Gender-Neutral Restrooms at UF Map](https://www.google.com/maps/d/u/0/edit?mid=1q6SbWhwmYRCz1KHqyeUHjhyGguI&ll=29.644933459100784%2C-82.36141954894258&z=14)
+The course is designed for biology students with no prior computing experience. A pre-configured, brower-based JupyterHub environment removes the need to install software or own a powerful computer. Computing concepts are introduced through biological questions and learned through lecture slides and hands-on tutorials. Assessments support students to build competence through quizzes, group presentations and in-class exams. In the group project, students can choose their role and the assessment will reflect individual and group components. 
 
 ## Course Policies
 
@@ -163,36 +118,39 @@ For more information on gender-neutral and family restrooms see:
 Attendance will not be taken or factor into the grades for this class. However,
 experience suggests that students who regularly miss class often struggle to learn the material.
 
+### Assessments
 
-### Quiz/Exam Policy
+* Quizzes (2 x 7.5%), on Brightspace. Worth 15%
+* In-person exam #1, in class. Worth 30%
+* Group assignment, Brightspace and in-class. Worth 20%
+* In-person exam 2, in class. Worth 30%
+* In-class participation. Worth 5%
 
-There are no quizzes or exams in this course.
+### Important dates
+ Friday, Jan 29 2027: Quiz 1
+ Friday, Feb 12 2027: In-person exam #1
+ Friday, Feb 26 2027: Quiz 2
+ Wednesday, Mar 03 2027: Group projects released
+ Monday, Mar 22 2027: Group projects - slides and data figure due by 12 pm
+ Tuesday, Mar 23 2027: Group presentations
+ TBD, in-person exam #2 
 
-
-### Make-up policy
-
-Life happens and therefore there is an automatic grace period of 48 hours for
-the submission of late assignments with no need to request an extension.
-However, it is highly recommended that you submit assignments on time when
-possible because assignments build on one another and it can be hard to catch up
-if you fall behind. Reasonable requests for longer extensions will also be granted.
-Assignments turned in after the 48 hour grace period without an extension will be
-be graded with a 20% penalty.
-
-
-### Assignment policy
-
-Assignments are due Monday night by 11:59 pm Eastern Time.
-This timing allows you to be finished with one week's material before starting the next week's material.
-Assignments should be submitted as links to via Canvas.
+### Deferrals
+* Each quiz has an automatic 1 day extension. If you need additional time, please contact me. 
+* Please notify me within 24 hours if you have missed in-class exam 1 or 2. 
+* If the first in-class exam is missed for any reason, its weight is transferred to the second in-class exam. Your second in-class exam will then be worth 60% of your grade. 
+* If the second in-class exam is to be deferred, this will occur the **week after**, and should be arranged with the instructor.  
 
 ### Course Technology
 
-Students are required to provide their own laptops and to install free and open
-source software on those laptops. Support will be provided by the instructor in
-the installation of required software. If you don't have access to a laptop
-please contact the instructor and they will do their best to provide you with
-one.
+Students are required to provide their own laptops and to connect to [UVic JupyterHub](https://jhub-cosi.uvic.ca/). Support will be provided by the instructor if additional software is to be installed. If you don't have access to a laptop please contact the instructor and they will do their best to provide you with one.
+
+### Use of AI in the course
+Artificial Intelligence (AI) is rapidly reshaping how we write code and analyse data. Working productively with AI requires judgement, biological knowledge and a good base of coding skills, which will also help you recognize when AI is wrong. With that in mind, here are the rules for the course: 
+* Use AI to explain error messages you may receive while coding and to gain background knowledge needed for your in-class activities. 
+* Do not use AI to generate code or written answers you submit as your own during quizzes, the group project and in-class exams. 
+* Do not use AI to directly answer questions posed during lectures. 
+* In your group project, you must disclose any use of AI. You should be prepared to explain how you used AI and to interpret your analysis. Failure to disclose or if you cannot explain your work will result in a zero for the group as you are collectively responsible for the project.
 
 
 ### Materials and Supplies Fees
@@ -200,47 +158,31 @@ one.
 There are no materials and supplies fees for this course.
 
 
-## UF Policies
+### UVic Grading Scheme
 
-Information on UF academic policies, academic resources, and compus health and wellness resources is available on the [Academic Policies & Resources webpage](https://go.ufl.edu/syllabuspolicies).
+- **A+ 90-100**
+- **A 85-89**
+- **A- 80-84**
+- **B+ 77-79**
+- **B 73-76**
+- **B- 70-72**
+- **C+ 65-69**
+- **C 60-64**
+- **C 60-64**
+- **D 50-59**
+- **F <50**
+- **N\*\* <50**
 
-## Grading Policies
+Learners who have completed the following elements will be considered to have completed the course and will be assigned a final grade:
 
-The goal of grading in this class is to encourage practice, which is crucial to learning computing skills.
-Given that goal grading is based on weekly (equally weighted) assignments, with the focus of each assignment on practicing new material learned each week and reinforcing information learned earlier in the semester.
+- In-class exam 1 and 2
+- Group assignment
 
-Because the goal is practice, exercises in assignments will be graded as follows:
+Failure to complete one or more of these elements will result in a grade of "N" regardless of the cumulative percentage on other elements of the course. An N is a failing grade, and it factors into a learner's GPA as 0. The maximum percentage that can accompany an N on a learner's transcript is 49.
 
-* Code runs, uses the requested approach, and produces approximately the correct answer: 100%
-* Attempts to solve the problem and makes some progress using the core concept, but does not produce approximately the correct answer or demonstrate basic comfort with the core concept: 50%
-* Not submitted or no meaningful effort demonstrated: 0%
+## Territory Acknowledgement
 
-Students also enter the class with different levels of experience.
-The goal of assignments to is help students grow as computational scientists whether they are complete novices or have some limited background in coding.
-Therefore, on many assignments there are optional *Challenge* exercises that are both more difficult and require integrating all of the weeks material.
-Students who are already familiar with the basics may choose to submit *Challenge* exercises in place of regular exercises if they wish.
-One *Challenge* exercise counts for two regular exercises.
-Alternatively *Challenge* exercises can be completed in addition to all regular exercises for up to 10 pts of extra credit.
-Please indicate at the top of your assignment if you are substituting *Challenge* exercises.
-
-### Grading scale
-
-- **A 93-100**
-- **A- 90-92.9**
-- **B+ 87-89.9**
-- **B 83-86.9**
-- **B- 80-82.9**
-- **C+ 77-79.9**
-- **C 73-76.9**
-- **C- 70-72.9**
-- **D+ 67-69.9**
-- **D 60-66.9**
-- **E <60**
-
-
-### UF grading policies for assigning grade points
-
-UF policies related to grades are available on the [Grades and Grading Policies webpage](https://catalog.ufl.edu/UGRD/academic-regulations/grades-grading-policies/).
+We acknowledge and respect the Lək̓ʷəŋən (Songhees and Xʷsepsəm/Esquimalt) Peoples on whose territory the university stands, and the Lək̓ʷəŋən and WSÁNEĆ Peoples whose historical relationships with the land continue to this day.
 
 ## Course Schedule
 
